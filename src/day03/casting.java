@@ -27,10 +27,22 @@ public class casting {
         // casting olayında double değer int değere dönüşürse yuvarlama yapılmaz.
         // virgülden sonrası silinir
 
-        int yazili1=80;
-        int yazili2=95;
-        double ortalama=((double)yazili1+yazili2)/2;
-        System.out.println("Ortalama: "+ortalama);
+        int yazili1 = 80;
+        int yazili2 = 95;
+        double ortalama = ((double) yazili1 + yazili2) / 2;
+        System.out.println("Ortalama: " + ortalama);
+
+   /*
+            (int) 3.99 ------> 3        virgülden sonrası atıldı
+            (double) 7/2 -----> 3.5     önce 7yi 7.0 yapıp 2'ye böldü
+            (double) (7/2)----> 3.0     önce int 7'yi int 2'ye bölüp 3 buluyor onu double yapıyor
+            int a = 5.0 ------> CTE     Hata Verir
+    */
+        int x = 7;
+        int y = 2;
+        System.out.println((double) 7 / 2);  // 3.5
+        System.out.println((double) (7 / 2));  // 3.0
+
 
 
     }
