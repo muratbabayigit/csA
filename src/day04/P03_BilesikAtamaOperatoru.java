@@ -23,8 +23,8 @@ public class P03_BilesikAtamaOperatoru {
         a-=3    a değerinden 3 çıkar yeni değeri yeniden yeni a değeri olarak kaydet
         a*=3    a değerini 3 ile çarp yeni değeri yeniden yeni a değeri olarak kaydet
         a/=3    a değerini 3 e böl yeni değeri yeniden  yeni a değeri olarak kaydet
-        a++     a değerini 1 artırır
-        a--     a değerini 1 azaltır
+        a++;     a değerini 1 artırır
+        a--;     a değerini 1 azaltır
 
         AP sınavlarında a++ ve a-- yanına bir şey yazılmaz tek satır olarak bırakılır
  */
